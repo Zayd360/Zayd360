@@ -60,6 +60,8 @@ EDA + linear and KNN regression on 16,000+ games. Regional sales strongly predic
 
 ![Zaid's GitHub stats](https://github-readme-stats.vercel.app/api?username=Zayd360&show_icons=true&theme=default)
 
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zayd360&layout=compact&theme=default&hide=jupyter%20notebook)
+
 ## 📫 Connect with me
 
 - **LinkedIn:** [linkedin.com/in/zaidahmad-](https://www.linkedin.com/in/zaidahmad-)
