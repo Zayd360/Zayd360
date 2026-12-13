@@ -22,8 +22,8 @@ I turn raw data into decisions. My focus: e-commerce analytics, classification m
 
 ### 🛒 [Olist E-commerce SQL Analysis](https://github.com/Zayd360/olist-ecommerce-sql-analysis)
 **Question:** Where does a Brazilian marketplace actually make its money — and where does it leak it?
-10 business questions in SQLite over 100k real orders: **R$ 15.4M revenue across 96,478 delivered orders**. Found health_beauty is the top category, São Paulo drives 37.4% of revenue, credit card is 77% of orders, and only 3.0% of customers ever order twice.
-**Stack:** SQL (SQLite), Python
+15 business questions in PostgreSQL 16 over 100k real orders: **R$ 15.4M revenue across 96,478 delivered orders**. Found health_beauty is the top category, São Paulo drives 37.4% of revenue, credit card is 77% of orders, and only 3.0% of customers ever order twice — then proved retention is the leak: 0.2–0.7% month-1 cohort retention, but half of repeat buyers return within 30 days.
+**Stack:** SQL (PostgreSQL), Python
 
 ### 🇮🇳 [India Health Dashboard — NFHS-5](https://github.com/Zayd360/india-health-dashboard-nfhs5)
 **Question:** How do health and living conditions vary across India's states — and where are the gaps?
